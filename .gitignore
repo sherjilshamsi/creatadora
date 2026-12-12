@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+/bracket.stl
+/bracket.obj
+/bracket.glb

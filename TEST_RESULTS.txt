@@ -1,0 +1,35 @@
+test_atomic_rollback (test_sculta_safe.Tests.test_atomic_rollback) ... ok
+test_bad_numeric (test_sculta_safe.Tests.test_bad_numeric) ... ok
+test_box_volume (test_sculta_safe.Tests.test_box_volume) ... ok
+test_budget (test_sculta_safe.Tests.test_budget) ... ok
+test_cli_no_overwrite (test_sculta_safe.Tests.test_cli_no_overwrite) ... ok
+test_cli_symlink (test_sculta_safe.Tests.test_cli_symlink) ... ok
+test_csg_cut (test_sculta_safe.Tests.test_csg_cut) ... ok
+test_csg_intersect (test_sculta_safe.Tests.test_csg_intersect) ... ok
+test_csg_union (test_sculta_safe.Tests.test_csg_union) ... ok
+test_cylinder (test_sculta_safe.Tests.test_cylinder) ... ok
+test_frame_limit (test_sculta_safe.Tests.test_frame_limit) ... ok
+test_glb (test_sculta_safe.Tests.test_glb) ... ok
+test_move_rotate_scale (test_sculta_safe.Tests.test_move_rotate_scale) ... ok
+test_no_arbitrary_execution (test_sculta_safe.Tests.test_no_arbitrary_execution) ... ok
+test_obj (test_sculta_safe.Tests.test_obj) ... ok
+test_precision (test_sculta_safe.Tests.test_precision) ... ok
+test_random_boxes (test_sculta_safe.Tests.test_random_boxes) ... ok
+test_reject_empty (test_sculta_safe.Tests.test_reject_empty) ... ok
+test_reject_point_contact (test_sculta_safe.Tests.test_reject_point_contact) ... ok
+test_rpc_path_denied (test_sculta_safe.Tests.test_rpc_path_denied) ... ok
+test_sphere (test_sculta_safe.Tests.test_sphere) ... ok
+test_stdio_roundtrip (test_sculta_safe.Tests.test_stdio_roundtrip) ... ok
+test_stl (test_sculta_safe.Tests.test_stl) ... ok
+test_strict_json (test_sculta_safe.Tests.test_strict_json) ... ok
+test_torus (test_sculta_safe.Tests.test_torus) ... ok
+test_transaction (test_sculta_safe.Tests.test_transaction) ... ok
+test_triangle_budget (test_sculta_safe.Tests.test_triangle_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 3.526s
+
+OK
+Independent trimesh stl: watertight=True, consistent=True, volume=35712
+Independent trimesh obj: watertight=True, consistent=True, volume=35712
+Independent trimesh glb: watertight=True, consistent=True, volume=3.571199657e-05

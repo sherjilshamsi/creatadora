@@ -1,0 +1,5 @@
+# Millimeters; underscore names are omitted from whole-scene export.
+_base = box(80,40,8)
+_upright = box(8,40,45) | move(-36,0,0)
+_slot = box(18,12,12) | move(15,0,-2)
+bracket = _base | union(_upright) | cut(_slot)
